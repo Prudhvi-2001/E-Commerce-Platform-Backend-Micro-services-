@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "events": "^3.3.0",
+    "redis": "^5.6.1"
+  }
+}
